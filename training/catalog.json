@@ -1,0 +1,939 @@
+{
+  "format": 1,
+  "scenarios": [
+    {
+      "id": "hummer-control-time2kill",
+      "name": "Hummer Training Control",
+      "author": "Time[2]Kill",
+      "trains": "Humvee micro",
+      "summary": "Three Humvees full of Missile Defenders and two Ambulances against five waves of Quad Cannons, from 15 to 75. Keep the Control Center standing.",
+      "home": "https://www.gamereplays.org/community/Hummer_Training_Control-t483583.html",
+      "map": {
+        "folder": "Hummer Training Control Map by time2kill v4",
+        "files": [
+          {
+            "name": "Hummer Training Control Map by time2kill v4.map",
+            "size": 21266,
+            "sha256": "aae84a709becc1bf30485d49a7bc5554160aa4f8c71566deefb3b57a04cdfbe5",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/hummer-control-time2kill/Hummer%20Training%20Control%20Map%20by%20time2kill%20v4.map"
+          },
+          {
+            "name": "Hummer Training Control Map by time2kill v4.tga",
+            "size": 124523,
+            "sha256": "3c9d171d08edc3f1739797848c49a0d47481ab95b36280d3dcc34198b419d1f7",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/hummer-control-time2kill/Hummer%20Training%20Control%20Map%20by%20time2kill%20v4.tga"
+          }
+        ]
+      },
+      "solo": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionChina",
+            "team": 2
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionChina",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "humvee-micro-mrgreen",
+      "name": "Humvee Micro",
+      "author": "MrGreen",
+      "trains": "Humvee micro",
+      "summary": "Three Humvees and two Ambulances against wave after wave; the next wave comes when the last is destroyed. Kills earn money for drones and upgrades.",
+      "home": "https://www.gamereplays.org/cnczerohour/portals.php?show=page&name=zero-hour-new-humvee-training-map-2015",
+      "map": {
+        "folder": "humvee micro by mrgreen [v2]",
+        "files": [
+          {
+            "name": "humvee micro by mrgreen [v2].map",
+            "size": 73137,
+            "sha256": "f4466eadbb6c4b8235600aae998874c7d30c4be6f4b9061a9f12f7bc0f9e1440",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/humvee-micro-mrgreen/humvee%20micro%20by%20mrgreen%20%5Bv2%5D.map"
+          },
+          {
+            "name": "humvee micro by mrgreen [v2].tga",
+            "size": 65580,
+            "sha256": "117651ce99a688f556197893a85d5b6ecd818af9adba6e89ee8211b07941f10c",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/humvee-micro-mrgreen/humvee%20micro%20by%20mrgreen%20%5Bv2%5D.tga"
+          },
+          {
+            "name": "map.ini",
+            "size": 8945,
+            "sha256": "2eecc3c6771b23ec38164a5777a8cc9181c4e8ac0ccd1c906e93b7a03967e230",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/humvee-micro-mrgreen/map.ini"
+          },
+          {
+            "name": "map.str",
+            "size": 1226,
+            "sha256": "fe889c9b62c3894bd864d3db76b9eea16049be2b739f517c7ce2a32c7db6a7fe",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/humvee-micro-mrgreen/map.str"
+          }
+        ]
+      },
+      "solo": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionChina"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionAmerica",
+            "team": 2
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionChina"
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-battlemaster-circle-of-death",
+      "name": "Battlemaster - Circle Of Death",
+      "author": "Jundiyy",
+      "trains": "Battlemaster micro against a friend",
+      "summary": "Both players start with the same group of Battlemasters and nothing else. The first to lose every unit loses.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=1002926",
+      "map": {
+        "folder": "MicroMap - Battlemaster - Circle Of Death",
+        "files": [
+          {
+            "name": "MicroMap - Battlemaster - Circle Of Death.map",
+            "size": 45331,
+            "sha256": "3dc7850815c8f5758af3f2203107f3690256c252eb72063609bd4d7281ee2000",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlemaster-circle-of-death/MicroMap%20-%20Battlemaster%20-%20Circle%20Of%20Death.map"
+          },
+          {
+            "name": "map.str",
+            "size": 404,
+            "sha256": "4627959e0782f64baa0d5c13005a30c9be75b1d3e5ee0993c4fef23ae9dd6c2f",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlemaster-circle-of-death/map.str"
+          },
+          {
+            "name": "MicroMap - Battlemaster - Circle Of Death.tga",
+            "size": 65580,
+            "sha256": "690b883117c29b432e89594714f4d28789753cc7e3f56c690442c2b2db30aeb9",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlemaster-circle-of-death/MicroMap%20-%20Battlemaster%20-%20Circle%20Of%20Death.tga"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionChina",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionChina",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-battlebus-horizon-heatwave",
+      "name": "BattleBus - Horizon Heatwave",
+      "author": "Jundiyy",
+      "trains": "Battle Bus micro against a friend",
+      "summary": "Both players start with the same group of Battle Buses and nothing else. The first to lose every unit loses.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=1002926",
+      "map": {
+        "folder": "MicroMap - BattleBus - Horizon Heatwave",
+        "files": [
+          {
+            "name": "MicroMap - BattleBus - Horizon Heatwave.map",
+            "size": 66187,
+            "sha256": "b51dfb21824d6692d829487aec5ae13347bf9f43fe97c236b663bb09cb6ef7b2",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlebus-horizon-heatwave/MicroMap%20-%20BattleBus%20-%20Horizon%20Heatwave.map"
+          },
+          {
+            "name": "map.str",
+            "size": 727,
+            "sha256": "2eb30d0f455b7d06bac716c0cd0aa1ee5188491da99ef69ae99906e289f0a360",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlebus-horizon-heatwave/map.str"
+          },
+          {
+            "name": "MicroMap - BattleBus - Horizon Heatwave.tga",
+            "size": 65580,
+            "sha256": "05b73c42c58df4c81fc43981e37f5a9c684e92480de516743be3c6cc00bae931",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlebus-horizon-heatwave/MicroMap%20-%20BattleBus%20-%20Horizon%20Heatwave.tga"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionGLA",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionGLA",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-battlebus-tournament-desert",
+      "name": "BattleBus - Tournament Desert",
+      "author": "Jundiyy",
+      "trains": "Battle Bus micro against a friend",
+      "summary": "Both players start with the same group of Battle Buses and nothing else. The first to lose every unit loses.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=1002926",
+      "map": {
+        "folder": "MicroMap - BattleBus - Tournament Desert",
+        "files": [
+          {
+            "name": "MicroMap - BattleBus - Tournament Desert.map",
+            "size": 152325,
+            "sha256": "6d7c099eca75bf18aeb77e043dfb6bc78e142942e8ad4380686113b2e1828f35",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlebus-tournament-desert/MicroMap%20-%20BattleBus%20-%20Tournament%20Desert.map"
+          },
+          {
+            "name": "map.str",
+            "size": 729,
+            "sha256": "ee2f6ff0e81a3e268d651c1430e7021ee48b53881397ba4c03e56e5b75cf74d0",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlebus-tournament-desert/map.str"
+          },
+          {
+            "name": "MicroMap - BattleBus - Tournament Desert.tga",
+            "size": 65580,
+            "sha256": "9928076e1f9c51709c7ef81507a1aa00b3fc89ea7d7c0bfc04252507dfa5adea",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-battlebus-tournament-desert/MicroMap%20-%20BattleBus%20-%20Tournament%20Desert.tga"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionGLA",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionGLA",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-helix-island-of-chaos",
+      "name": "Helix - Island Of Chaos",
+      "author": "Jundiyy",
+      "trains": "Helix micro against a friend",
+      "summary": "Both players start with the same group of Helixes and nothing else. The first to lose every unit loses.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=1002926",
+      "map": {
+        "folder": "MicroMap - Helix - Island Of Chaos",
+        "files": [
+          {
+            "name": "MicroMap - Helix - Island Of Chaos.map",
+            "size": 71834,
+            "sha256": "2a690bd115ca66c9b5a34868367b0a5bd69a11e23b4550fffe7fae01afd3e147",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-helix-island-of-chaos/MicroMap%20-%20Helix%20-%20Island%20Of%20Chaos.map"
+          },
+          {
+            "name": "map.str",
+            "size": 607,
+            "sha256": "07ca236a2855cb395f60a712eb424130861331075ad508de8a6957a88a348ba1",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-helix-island-of-chaos/map.str"
+          },
+          {
+            "name": "MicroMap - Helix - Island Of Chaos.tga",
+            "size": 65580,
+            "sha256": "2be6c1a21f1ddb56f1e431761c81773a505cf91aa6b54b71608aa71cb58cc4da",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-helix-island-of-chaos/MicroMap%20-%20Helix%20-%20Island%20Of%20Chaos.tga"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionChina",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionChina",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-helix-tournament-desert",
+      "name": "Helix - Tournament Desert",
+      "author": "Jundiyy",
+      "trains": "Helix micro against a friend",
+      "summary": "Both players start with the same group of Helixes and nothing else. The first to lose every unit loses.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=1002926",
+      "map": {
+        "folder": "MicroMap - Helix - Tournament Desert",
+        "files": [
+          {
+            "name": "MicroMap - Helix - Tournament Desert.map",
+            "size": 149846,
+            "sha256": "194a34a0b886c8c7613d549fadb9422fc954bfb79eb7fa1186ceeeda761be315",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-helix-tournament-desert/MicroMap%20-%20Helix%20-%20Tournament%20Desert.map"
+          },
+          {
+            "name": "map.str",
+            "size": 611,
+            "sha256": "384809ccb8358478139c3488e599e495169afed77ced6c010ef495f89205ba8b",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-helix-tournament-desert/map.str"
+          },
+          {
+            "name": "MicroMap - Helix - Tournament Desert.tga",
+            "size": 65580,
+            "sha256": "0f5724df8b200ba042b0242c3532610397ba131e7fbf676d4d496eb2b57295a3",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-helix-tournament-desert/MicroMap%20-%20Helix%20-%20Tournament%20Desert.tga"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionChina",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionChina",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-humvee-mountain-mayhem",
+      "name": "Humvee - Mountain Mayhem",
+      "author": "Jundiyy",
+      "trains": "Humvee micro against a friend",
+      "summary": "Both players start with the same group of Humvees and nothing else. The first to lose every unit loses.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=1002926",
+      "map": {
+        "folder": "MicroMap - Humvee - Mountain Mayhem",
+        "files": [
+          {
+            "name": "MicroMap - Humvee - Mountain Mayhem.map",
+            "size": 79344,
+            "sha256": "afef676163357a0e36523a7f6e1b6a0cf36b860e709a1bfd6971220378f79f4e",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-humvee-mountain-mayhem/MicroMap%20-%20Humvee%20-%20Mountain%20Mayhem.map"
+          },
+          {
+            "name": "map.str",
+            "size": 657,
+            "sha256": "face1bf97dcce97a2e3bd19445d37e3f74ae555ad79947911f1403f1482f9c37",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-humvee-mountain-mayhem/map.str"
+          },
+          {
+            "name": "MicroMap - Humvee - Mountain Mayhem.tga",
+            "size": 65580,
+            "sha256": "d7acb2fa5734a66b064f006446d408153554e08001139ef4d0e8dbad9b721c0e",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-humvee-mountain-mayhem/MicroMap%20-%20Humvee%20-%20Mountain%20Mayhem.tga"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionAmerica",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-humvee-tournament-desert",
+      "name": "Humvee - Tournament Desert",
+      "author": "Jundiyy",
+      "trains": "Humvee micro against a friend",
+      "summary": "Both players start with the same group of Humvees and nothing else. The first to lose every unit loses.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=1002926",
+      "map": {
+        "folder": "MicroMap - Humvee - Tournament Desert",
+        "files": [
+          {
+            "name": "MicroMap - Humvee - Tournament Desert.map",
+            "size": 150549,
+            "sha256": "5bec0b9a788f934ee783d11549fdb3067f6f567069c7472424a9fbdec7755b87",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-humvee-tournament-desert/MicroMap%20-%20Humvee%20-%20Tournament%20Desert.map"
+          },
+          {
+            "name": "map.str",
+            "size": 661,
+            "sha256": "04dd44ec4c0ae4ea4a5e703878ea280930c3e7ab12cea14094bb26728af55c7b",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-humvee-tournament-desert/map.str"
+          },
+          {
+            "name": "MicroMap - Humvee - Tournament Desert.tga",
+            "size": 65580,
+            "sha256": "9928076e1f9c51709c7ef81507a1aa00b3fc89ea7d7c0bfc04252507dfa5adea",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-humvee-tournament-desert/MicroMap%20-%20Humvee%20-%20Tournament%20Desert.tga"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionAmerica",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-quad-forgotten-ruins",
+      "name": "Quad - Forgotten Ruins",
+      "author": "Jundiyy",
+      "trains": "Quad Cannon micro against a friend",
+      "summary": "Both players start with the same group of 30 Quad Cannons and nothing else. The first to lose every unit loses.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=1002926",
+      "map": {
+        "folder": "MicroMap - Quad - Forgotten Ruins",
+        "files": [
+          {
+            "name": "MicroMap - Quad - Forgotten Ruins.map",
+            "size": 78414,
+            "sha256": "ad1964e9690845ef082e1354f1bdcab0a42d94e00bb1ae635874e6703fce412d",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-quad-forgotten-ruins/MicroMap%20-%20Quad%20-%20Forgotten%20Ruins.map"
+          },
+          {
+            "name": "map.str",
+            "size": 190,
+            "sha256": "88bd63e33ef87fafb76f30cd52f32c69dc8ec6a074aa84eac218d2ae7cd94320",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-quad-forgotten-ruins/map.str"
+          },
+          {
+            "name": "MicroMap - Quad - Forgotten Ruins.tga",
+            "size": 65580,
+            "sha256": "87745f47495b955c12f77aa9ad184c998ea6246ffe0afca7064886f42e36e738",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/micro-quad-forgotten-ruins/MicroMap%20-%20Quad%20-%20Forgotten%20Ruins.tga"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionGLA",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionGLA",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "desert-gauntlet-bkr",
+      "name": "Desert Gauntlet",
+      "author": "BKR",
+      "trains": "25 short drills",
+      "summary": "Twenty-five levels, each a small task with its own units and a hint on how to beat it. Not for beginners.",
+      "home": "https://www.cnclabs.com/downloads/details.aspx?id=3145",
+      "map": {
+        "folder": "Desert Gauntlet V2",
+        "files": [
+          {
+            "name": "Desert Gauntlet V2.map",
+            "size": 92119,
+            "sha256": "5f81e4d993ea5bd28466e14be4212dc1609b31370bc2a78122e80f338a42d86f",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/desert-gauntlet-bkr/Desert%20Gauntlet%20V2.map"
+          },
+          {
+            "name": "Desert Gauntlet V2.tga",
+            "size": 262188,
+            "sha256": "9b7b02b1880ad8a31b8a8ffc923d3580172108411f1850034408cd11615790e4",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/desert-gauntlet-bkr/Desert%20Gauntlet%20V2.tga"
+          },
+          {
+            "name": "map.ini",
+            "size": 22428,
+            "sha256": "63d0d642eec3eaed8221951c5cc39b27514ec5cce5eb5362c165c81a1e576609",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/desert-gauntlet-bkr/map.ini"
+          },
+          {
+            "name": "map.str",
+            "size": 6112,
+            "sha256": "c92276cef72284bf0c1ec58d824372e900ef080f04781aec71b752ddda74235a",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/desert-gauntlet-bkr/map.str"
+          }
+        ]
+      },
+      "mission": {}
+    },
+    {
+      "id": "king-raptor-splitfire",
+      "name": "King Raptor Splitfire",
+      "author": "ScreeemxX",
+      "trains": "Raptor split fire",
+      "summary": "Ten waves head for your Chemistry Center. Spread each King Raptor's missiles over several targets to stop them all.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=897218",
+      "map": {
+        "folder": "King Raptor Splitfire Training - by ScreeemxX",
+        "files": [
+          {
+            "name": "King Raptor Splitfire Training - by ScreeemxX.map",
+            "size": 313743,
+            "sha256": "ff95a6b18bc8781f26802e95bfb07edae393d3d9897bf3a21c4ec2aacc365d7b",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/king-raptor-splitfire/King%20Raptor%20Splitfire%20Training%20-%20by%20ScreeemxX.map"
+          },
+          {
+            "name": "King Raptor Splitfire Training - by ScreeemxX.tga",
+            "size": 65580,
+            "sha256": "e12cdc71809e4c75ad421cf92a87bf331ff6f608068e3b7f368d782acae4552c",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/king-raptor-splitfire/King%20Raptor%20Splitfire%20Training%20-%20by%20ScreeemxX.tga"
+          },
+          {
+            "name": "map.str",
+            "size": 2932,
+            "sha256": "ae6f9ed5a3873b4076df3f7086903674a26fd181ad2e2baa732b614d605c5dee",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/king-raptor-splitfire/map.str"
+          }
+        ]
+      },
+      "mission": {}
+    },
+    {
+      "id": "comanche-training-kovalevy",
+      "name": "Comanche Training",
+      "author": "Kovalevy",
+      "trains": "Comanche control",
+      "summary": "Hold the Town Hall with Comanches against GLA waves that grow, Battle Buses among them. Hard alone; made for up to three.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=987928",
+      "map": {
+        "folder": "Comanche Training",
+        "files": [
+          {
+            "name": "Comanche Training.map",
+            "size": 18853,
+            "sha256": "1ad82f8d59021df7ddbef05bb8f482b77fda5a7057a8d8bced5539e71f940c91",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/comanche-training-kovalevy/Comanche%20Training.map"
+          },
+          {
+            "name": "Comanche Training.tga",
+            "size": 65580,
+            "sha256": "2f47825331297ad09482c0ab4da7984c8f107eaa5f3fb8ee0c962d76d1d7390b",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/comanche-training-kovalevy/Comanche%20Training.tga"
+          },
+          {
+            "name": "map.str",
+            "size": 108,
+            "sha256": "1ce26b8b72b5dddd48be95e07430fd54cf738959b54d7f8e421a2d7d253cabf1",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/comanche-training-kovalevy/map.str"
+          }
+        ]
+      },
+      "solo": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionChina",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionGLA",
+            "team": 2
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionChina",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionGLA",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "hummer-survival-opsnyder",
+      "name": "Hummer Survival",
+      "author": "Opsnyder",
+      "trains": "Humvee micro with a shop",
+      "summary": "Two Humvees and an Ambulance against waves that go for your radio station. Kills pay cash for more units and upgrades at the shop in town.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=538309",
+      "map": {
+        "folder": "[^OwN^]Hummer survival v2 edit3",
+        "files": [
+          {
+            "name": "[^OwN^]Hummer survival v2 edit3.map",
+            "size": 49626,
+            "sha256": "53ff0cbc7bd7e2f7f09ca892883161d3f50eab420d6143d41590e2078c30f44d",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/hummer-survival-opsnyder/%5B%5EOwN%5E%5DHummer%20survival%20v2%20edit3.map"
+          },
+          {
+            "name": "[^OwN^]Hummer survival v2 edit3.tga",
+            "size": 65580,
+            "sha256": "dec037ebc2b060ebefea0b960441d00044d62bc75f38b126d71ba4cf35a110bc",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/hummer-survival-opsnyder/%5B%5EOwN%5E%5DHummer%20survival%20v2%20edit3.tga"
+          },
+          {
+            "name": "map.ini",
+            "size": 4481,
+            "sha256": "3c646d81f9d6f98f6c2b85d687cc0924eff52df2564895dbf629d7a8a3964cd4",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/hummer-survival-opsnyder/map.ini"
+          }
+        ]
+      },
+      "solo": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionGLA",
+            "team": 1
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionChina",
+            "team": 2
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionGLA",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionGLA",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionChina",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "race-map-sd",
+      "name": "Race Map",
+      "author": "StefanDeath",
+      "trains": "Technical driving",
+      "summary": "Drive a Technical round a track full of traps. The host picks the difficulty, the track and the laps with a Humvee at the start.",
+      "home": "https://www.gamereplays.org/community/index.php?showtopic=804634",
+      "map": {
+        "folder": "Race Map by SD v 3,2",
+        "files": [
+          {
+            "name": "Race Map by SD v 3,2.map",
+            "size": 165332,
+            "sha256": "62b4940151c028a39d74a64f7dfef2ebbef3bc96fcffca122c6110778e7b418c",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/race-map-sd/Race%20Map%20by%20SD%20v%203%2C2.map"
+          },
+          {
+            "name": "map.str",
+            "size": 6175,
+            "sha256": "bc672af60872ebfad4c1babee68c6595c32e0c65861e79b8eaec85a2b4d57d50",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/race-map-sd/map.str"
+          },
+          {
+            "name": "Race Map by SD v 3,2.tga",
+            "size": 37530,
+            "sha256": "1b79b6ba7981e065c5950f6896406fd6a9a5eb89f748d4d18249b298e6bd2cdf",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/race-map-sd/Race%20Map%20by%20SD%20v%203%2C2.tga"
+          }
+        ]
+      },
+      "solo": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionGLA"
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionGLA"
+          },
+          {
+            "seat": "friend",
+            "side": "FactionGLA"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-survival-island-bkr",
+      "name": "Bus Survival Island",
+      "author": "BKR",
+      "trains": "Kiting with a Battle Bus",
+      "summary": "One Battle Bus full of RPG Troopers against ten waves. Keep moving and keep shooting: when your bus is destroyed you have lost.",
+      "home": "https://www.cnclabs.com/downloads/details/3146/",
+      "map": {
+        "folder": "Bus Survival Island V1",
+        "files": [
+          {
+            "name": "Bus Survival Island V1.map",
+            "size": 186711,
+            "sha256": "b84bfab6289ee149a0d679cad94552a929f101dba39d18743df47d09f789f5c5",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/bus-survival-island-bkr/Bus%20Survival%20Island%20V1.map"
+          },
+          {
+            "name": "Bus Survival Island V1.tga",
+            "size": 262188,
+            "sha256": "b51b8aea79e31ea0d4bab79b543cb4b1c0c8e933be4980dcabf43cbaeda5ed8e",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/bus-survival-island-bkr/Bus%20Survival%20Island%20V1.tga"
+          },
+          {
+            "name": "map.str",
+            "size": 1958,
+            "sha256": "a8143deea6eca6a731cc11aec8d869bf9c8413d88e2f53ef03243218894d52f9",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/bus-survival-island-bkr/map.str"
+          }
+        ]
+      },
+      "solo": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionChinaInfantryGeneral",
+            "team": 1
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionGLAStealthGeneral",
+            "team": 2
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionChinaInfantryGeneral",
+            "team": 1
+          },
+          {
+            "seat": "friend",
+            "side": "FactionChinaInfantryGeneral",
+            "team": 1
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionGLAStealthGeneral",
+            "team": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "aod-pasha-challenges-you",
+      "name": "Pasha Challenges You",
+      "author": "Pasha",
+      "trains": "Base defence",
+      "summary": "Build a base and hold your Command Center through twenty attacks by land, air, sea and tunnel until the clock reaches zero.",
+      "home": "https://www.cnclabs.com/downloads/details/2214/",
+      "map": {
+        "folder": "AOD Pasha Challanges You (4P) v_00 [pashacnc com]",
+        "files": [
+          {
+            "name": "AOD Pasha Challanges You (4P) v_00 [pashacnc com].map",
+            "size": 56535,
+            "sha256": "aea48b4a4ed0fd60450f9f5c54e6f8f38010c589ff1640e666bd50798dfff9e0",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/aod-pasha-challenges-you/AOD%20Pasha%20Challanges%20You%20%284P%29%20v_00%20%5Bpashacnc%20com%5D.map"
+          },
+          {
+            "name": "AOD Pasha Challanges You (4P) v_00 [pashacnc com].tga",
+            "size": 65580,
+            "sha256": "a7fcfce7b3226604d581560d0141d8a9a6e16784ef05fbe2174084f9a5261dc3",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/aod-pasha-challenges-you/AOD%20Pasha%20Challanges%20You%20%284P%29%20v_00%20%5Bpashacnc%20com%5D.tga"
+          },
+          {
+            "name": "map.str",
+            "size": 1227,
+            "sha256": "6f17e1f781d7c4caf4e7ffd928feddaabb7649f942d36894b49098866c2121e8",
+            "url": "https://raw.githubusercontent.com/clubhouse-bay/generals-releases/main/training/maps/aod-pasha-challenges-you/map.str"
+          }
+        ]
+      },
+      "solo": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1,
+            "start": 0
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionGLA",
+            "team": 2,
+            "start": 4
+          }
+        ]
+      },
+      "together": {
+        "slots": [
+          {
+            "seat": "you",
+            "side": "FactionAmerica",
+            "team": 1,
+            "start": 0
+          },
+          {
+            "seat": "friend",
+            "side": "FactionAmerica",
+            "team": 1,
+            "start": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
+            "side": "FactionGLA",
+            "team": 2,
+            "start": 4
+          }
+        ]
+      }
+    }
+  ]
+}

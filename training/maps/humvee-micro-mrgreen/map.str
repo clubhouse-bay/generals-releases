@@ -1,0 +1,107 @@
+CHINA_COMP_REQUIRED_SLOT_3
+  "A vChina CPU must be in slot 3 for this map to work."
+End
+
+CREATOR_MRGREEN
+	"Map created by MrGreen."
+End
+
+MICRO_HUMVEES
+	"Use your Humvees to destroy all enemy units."
+End
+
+GOOD_LUCK_EAT_VEGGIES
+	"Good luck! And remember, eat your vegetables!"
+End
+
+WAVE_QUADS
+	"Quad Squad"
+End
+
+WAVE_GATTS
+	"Greedy Gatts"
+End
+
+TXT_REBELS
+	"Rebel Revolt"
+End
+
+TXT_BURTEY
+	"Got a Present For Ya"
+End
+
+TXT_INF
+	"Immortal Infantry"
+End
+
+TXT_GATTS_R
+	"Return of the Greedy Gatts"
+End
+
+TXT_BOONS
+	"Boon Bonanza"
+End
+
+TXT_PALS
+	"Clean Freaks"
+End
+
+TXT_MDS
+	"Let Me Launch One"
+End
+
+TXT_HUMMERS
+	"Ham... but with a V"
+End
+
+TXT_TERROR
+	"Explosive Marathon"
+End
+
+TXT_SCORPS
+	"Don't Get Stung"
+End
+
+TXT_EMPERORS
+	"Two Dorrar Fry Tank"
+End
+
+TXT_BUSES
+	"Public Transport"
+End
+
+TXT_TECHS
+	"I Bought a Jeep"
+End
+
+TXT_NOOKS
+	"Someone, Call an Ambulance"
+End
+
+TXT_MOBS
+	"Anger Management"
+End
+
+TXT_LASERS
+	"The Future"
+End
+
+TXT_SCUDS
+	"What Goes Up Must Come Down"
+End
+
+TXT_AUR
+	"Dodge This"
+End
+
+TXT_FINAL
+	"Judgement Day"
+End
+
+VICTORY
+	"Well done, you are a true Humvee lamer!"
+End
+
+FAILURE
+	"Better luck next time."
+End

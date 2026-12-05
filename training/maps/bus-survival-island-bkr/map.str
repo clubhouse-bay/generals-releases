@@ -1,0 +1,72 @@
+WrongSettings
+"You failed to set the game up properly. \n Player 8 should be GLA Stealth while everyone else isn't."
+End
+
+MapCredits
+"Map by BKR."
+End
+
+NMActivated
+"I told you not to harm the angels! \n Prepare for unspeakable pain!"
+End
+
+MoreXP
+"Enemies provide more XP for General Promotions."
+End
+
+MoreXPAgain
+"Enemies provide even more XP for General Promotions!"
+End
+
+SCRIPT:InstructionsIntro
+"HOTKEY your Command Center before you forget. \n \n Welcome to Bus Survival Island. Here you will be facing waves of enemies using just a Battle Bus filled with RPG Troopers along with your Generals Powers. Enemies spawn at the bottom of the map, so avoid that area between waves. There are 10 waves total with 2 bonus waves in between. DON'T under any circumstances lose your bus or you lose. \n \n The following GPs will grant 2 Radar Van Scans from your bus: \n Paladin Tank, Pathfinder, Stealth Fighter, Marauder Tank, Scud Launcher, Hijacker, Technical Training, Cash Hack 1-3, Red Guard Training, Artillery Training, Nuke Cannon. \n \n Good luck, and don't harm the angels."
+End
+
+SCRIPT:Wave1
+"Wave 1: Sentry Drones"
+End
+
+SCRIPT:Wave2
+"Wave 2: Combat Cycles, Technicals, Quad Cannons"
+End
+
+SCRIPT:Wave3
+"Wave 3: Dragon Tanks, Gatling Tanks"
+End
+
+SCRIPT:Wave4
+"Wave 4: Toxin Tractors, Avengers, ECMs"
+End
+
+SCRIPT:Wave5
+"Wave 5: UN Humvees, Car Bombs"
+End
+
+SCRIPT:Wave6
+"Wave 6: Battlemasters, Marauders, Paladins"
+End
+
+SCRIPT:Wave7
+"Wave 7: Helixes, Comanches, Quads, Humvees, Hellfire Drones, Aurora"
+End
+
+SCRIPT:Wave8
+"Wave 8: Tomahawks, Avengers, Marauders, Combat Cycles"
+End
+
+SCRIPT:Wave9
+"Wave 9: SCUDs, Battlemasters, ECMs, Gatling Tanks, Laser Tanks"
+End
+
+SCRIPT:Wave10
+"Final Wave: Spectres, Nuke Cannons, SCUDs, Overlords,
+Gatling Tanks, Humvees, ECMs, Avengers, Helixes"
+End
+
+SCRIPT:BonusWave
+"Bonus Wave incoming in:"
+End
+
+SCRIPT:BonusExpire
+"Bonus Planes expire in:"
+End

@@ -1,0 +1,193 @@
+Intro1
+"Somewhere in a secretly Place"
+END
+
+Intro2
+"Our Chemistry-center"
+END
+
+Intro3
+"This is where all our weapons become stronger and get more power"
+END
+
+Intro4
+"The Gla is trying to destroy it ..."
+END
+
+Intro5
+"... but lose every time"
+END
+
+Intro6
+"If we want to keep our weapons strong, we have to defend this Center!"
+END
+
+Intro7
+"General, 
+\nuse your Micro and split your Ammo to the Gla troops wisely
+\nWe have only a few Airdefenders left, that's why we can't send you so much Unit's"
+END
+
+GoodLuck
+"Good Luck, General"
+END
+
+Credits
+"Map was designed and created by Blackxes"
+END
+
+
+Center75
+"General, 
+\nThe Center has taken damage over 25%"
+END
+
+Center50
+"General,
+\nThe Center has now only 50% stability"
+END
+
+Center25
+"General. Be Careful, 
+\nThe Center is almost destroyed. If it takes more damage, 
+\nit will be destroyed and we can't defend the Gla anymore"
+END
+
+
+Win
+"General, you win
+\nOur Chemistry-Center is now save and we can defend every single attack by the Gla.
+\nGood Job"
+END
+
+Lose1
+"General, you lose
+\nTo Restart this Mission, get in this Humvee.
+\nIf not, leave by moving the map up"
+END
+
+Lose2
+"Alright, General. 
+\nBut remember. Every single General who left this place, died.
+\nDo you remember your friend, General Granger?"
+END
+
+Lose3
+"Good Bye"
+END
+
+
+
+Cheater
+"Fine, you Cheater. 
+\nNow you'll get visits by people wich are the same as you, General."
+END
+
+
+
+//'''''''''''''''''''''''''''''
+//-----Waves-----
+//'''''''''''''''''''''''''''''
+
+
+Wave1
+"Wave 1
+\nRaptor: 1 - In Progress
+\n2x Combatbike"
+END
+
+Wave2
+"Wave 2
+\nRaptor: 1 - In Progress
+\n3x Combatbike"
+END
+
+Wave3
+"Wave 3
+\nRaptor: 1 - In Progress
+\n4x Combatbike"
+END
+
+Wave4
+"Wave 4
+\nRaptor: 1 - In Progress
+\n1x Combatbike | 1x Technical"
+END
+
+Wave5
+"Wave 5
+\nRaptor: 2 - In Progress
+\n3x Combatbike | 2x Technical"
+END
+
+Wave6
+"Wave 6
+\nRaptor: 1 - In Progress
+\n2x Combatbike | 1x Scorpiontank"
+END
+
+Wave7
+"Wave 7
+\nRaptor: 2 - In Progress
+\n4x Combatbike | 2x Rocketbuggy
+\n1x Toxintruck | 1x Radarvan"
+END
+
+Wave8
+"Wave 8
+\nRaptor: 3 - In Progress
+\n2x Maraudertank | 2x Scorpiontank"
+END
+
+Wave9
+"Wave 9
+\nRaptor: 2 - In Progress
+\n2x Battlebus | 1x Rocketbuggy"
+END
+
+Wave10
+"Wave 10
+\nRaptor: 4 - In Progress
+\n4x Combatbike | 1x Battlebus | 2x Rocketbuggy 
+\n1x Toxintruck | 1x Radarvan- | 3x Scorpiontank"
+END
+
+
+
+
+
+
+
+// Just for Testing
+
+RaptorKill1
+"1 Raptor has been killed"
+END
+
+RaptorKill2
+"2 Raptor has been killed"
+END
+
+RaptorKill3
+"3 Raptor has been killed"
+END
+
+RaptorKill4
+"4 Raptor has been killed"
+END
+
+RaptorKill5
+"5 Raptor has been killed"
+END
+
+RaptorKill6
+"6 Raptor has been killed"
+END
+
+
+SpawnRestartHumvee
+"Restart Humvee has been spawned and changed the relationship
+\nBetween - ComacheGuard and RestartHumvee (2)"
+END
+
+
