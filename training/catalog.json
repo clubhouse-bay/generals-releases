@@ -35,6 +35,12 @@
           {
             "seat": "computer",
             "level": "hard",
+            "side": "FactionAmerica",
+            "team": 1
+          },
+          {
+            "seat": "computer",
+            "level": "hard",
             "side": "FactionChina",
             "team": 2
           }
@@ -113,7 +119,8 @@
           {
             "seat": "computer",
             "level": "hard",
-            "side": "FactionChina"
+            "side": "FactionChina",
+            "team": 2
           }
         ]
       },
@@ -127,12 +134,13 @@
           {
             "seat": "friend",
             "side": "FactionAmerica",
-            "team": 2
+            "team": 1
           },
           {
             "seat": "computer",
             "level": "hard",
-            "side": "FactionChina"
+            "side": "FactionChina",
+            "team": 2
           }
         ]
       }
@@ -605,6 +613,12 @@
             "team": 1
           },
           {
+            "seat": "closed"
+          },
+          {
+            "seat": "closed"
+          },
+          {
             "seat": "computer",
             "level": "hard",
             "side": "FactionChina",
@@ -629,6 +643,9 @@
             "seat": "friend",
             "side": "FactionAmerica",
             "team": 1
+          },
+          {
+            "seat": "closed"
           },
           {
             "seat": "computer",
